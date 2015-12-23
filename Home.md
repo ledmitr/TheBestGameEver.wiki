@@ -2,5 +2,4 @@
 Welcome to the wiki of Tower defense game!  
 Game is developed using Unity 5.  
 Latest Android APK-file available at: [Download APK-file](https://github.com/ledmitr/TheBestGameEver/blob/client_network/client/testTowerDefense.apk)
-
 Documentation available at: [Download CHM-file](https://github.com/ledmitr/TheBestGameEver/blob/client_network/Documentation.chm)
